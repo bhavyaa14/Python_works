@@ -1,0 +1,18 @@
+# write a program to chk given string is pangram
+
+text = "The quick brown fox jumps over the lazy dog"
+
+alphabet ="abcdefghijklmnopqrstuvwxyz" 
+
+is_pangram = True
+
+for ch in alphabet:
+
+    if ch not in text:
+
+        is_pangram = False
+
+        break
+
+print(is_pangram)
+

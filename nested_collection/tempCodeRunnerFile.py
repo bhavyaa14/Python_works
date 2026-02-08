@@ -1,0 +1,1 @@
+        print(cur.get("symbol"))

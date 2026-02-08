@@ -1,0 +1,25 @@
+arr = [2,14,15,16,8]
+
+# square_list
+# cubes_list
+
+square_list = [num**2 for num in arr]
+
+print(square_list)
+
+cube_list = [num**3 for num in arr]
+
+print(cube_list)
+
+even_numbers =[num for num in arr if num % 2 == 0]
+
+print(even_numbers)
+
+odd_numbers =[num for num in arr if num % 2 != 0]
+
+print(odd_numbers)
+
+num_gt_five =[num for num in arr if num > 5]
+
+print(num_gt_five)
+
